@@ -4,14 +4,6 @@
 
 ## 一键安装
 
-### Windows
-```powershell
-powershell -Command "New-Item -ItemType Directory -Force -Path '$env:APPDATA\npm\node_modules\openclaw\skills\qintianjian'; Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/dapp20260215-lab/openclaw-qintianjian/main/qintianjian/SKILL.md' -OutFile '$env:APPDATA\npm\node_modules\openclaw\skills\qintianjian\SKILL.md'"
-```
-
-### Linux / macOS / WSL
-```bash
-mkdir -p ~/.npm-global/lib/node_modules/openclaw/skills/qintianjian && curl -sL "https://raw.githubusercontent.com/dapp20260215-lab/openclaw-qintianjian/main/qintianjian/SKILL.md" -o ~/.npm-global/lib/node_modules/openclaw/skills/qintianjian/SKILL.md
 ```
 
 ## 功能
